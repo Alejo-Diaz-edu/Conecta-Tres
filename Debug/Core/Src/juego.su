@@ -1,0 +1,5 @@
+../Core/Src/juego.c:43:6:Juego_CambiarJugador	4	static
+../Core/Src/juego.c:47:6:Juego_Reset	16	static
+../Core/Src/juego.c:62:6:Juego_RunLoop	88	static
+../Core/Src/juego.c:352:6:soltar_ficha	16	static
+../Core/Src/juego.c:389:6:detectar_Ganador	4	static

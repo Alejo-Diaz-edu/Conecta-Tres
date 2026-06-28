@@ -1,0 +1,11 @@
+../Core/Src/musica.c:9:13:Musica_SetFrecuencia	2
+../Core/Src/musica.c:24:6:Musica_Init	1
+../Core/Src/musica.c:31:6:Musica_Tono	2
+../Core/Src/musica.c:41:6:Musica_Silencio	2
+../Core/Src/musica.c:48:6:Musica_Detener	1
+../Core/Src/musica.c:53:6:Musica_ReproducirMelodia	3
+../Core/Src/musica.c:70:6:Musica_SonidoMovimiento	1
+../Core/Src/musica.c:78:6:Musica_SonidoFicha	1
+../Core/Src/musica.c:87:6:Musica_SonidoGanador	2
+../Core/Src/musica.c:138:6:Musica_SonidoMenu	1
+../Core/Src/musica.c:143:6:Musica_SonidoInicio	1

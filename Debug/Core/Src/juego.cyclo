@@ -1,0 +1,5 @@
+../Core/Src/juego.c:43:6:Juego_CambiarJugador	2
+../Core/Src/juego.c:47:6:Juego_Reset	3
+../Core/Src/juego.c:62:6:Juego_RunLoop	56
+../Core/Src/juego.c:352:6:soltar_ficha	7
+../Core/Src/juego.c:389:6:detectar_Ganador	193

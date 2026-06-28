@@ -1,0 +1,5 @@
+../Core/Src/pantalla.c:15:6:Set_LED	24	static
+../Core/Src/pantalla.c:23:6:WS2812_Send	32	static
+../Core/Src/pantalla.c:56:6:HAL_TIM_PWM_PulseFinishedCallback	16	static
+../Core/Src/pantalla.c:64:6:WS2812_WaitIdle	8	static
+../Core/Src/pantalla.c:74:6:HAL_TIM_PWM_PulseFinishedHalfCpltCallback	16	static

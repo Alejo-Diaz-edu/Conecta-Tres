@@ -1,0 +1,4 @@
+../Core/Src/Interfaz.c:17:6:SecuenciaInicio	40	static
+../Core/Src/Interfaz.c:58:6:Menu	56	static
+../Core/Src/Interfaz.c:311:6:MenuAnimacion	8	static
+../Core/Src/Interfaz.c:397:6:GanadorAnimacion	16	static
